@@ -1,8 +1,10 @@
 {
-  "name": "@alanagoyal/mcp-server",
+  "name": "@iflow-mcp/alanagoyal-mcp-server",
   "version": "1.0.14",
   "main": "src/mastra/tools/index.ts",
-  "bin": "dist/stdio.js",
+  "bin": {
+    "iflow-mcp-alanagoyal-mcp-server": "dist/stdio.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "mastra dev",
